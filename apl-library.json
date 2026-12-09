@@ -1,20 +1,20 @@
 {
-  "name": "dioptrin",
-  "package": "dioptrin",
-  "version": "1.0.0",
-  "title": "مكتبة dioptrin — مكتبة dioptrin للغة APL للغة APL",
-  "description": "مكتبة dioptrin للغة APL. كلمات عربية للغة APL تلف حزمة dioptrin.",
-  "entry": "dioptrin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dioptrin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dioptrin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dioptrin"
+ "name": "dioptrin",
+ "package": "dioptrin",
+ "version": "1.0.0",
+ "title": "مكتبة dioptrin للغة APL",
+ "description": "مكتبة dioptrin للغة APL. كلمات عربية للغة APL تلف حزمة dioptrin.",
+ "entry": "dioptrin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dioptrin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dioptrin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dioptrin"
 }
