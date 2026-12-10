@@ -3,7 +3,7 @@
  "package": "dioptrin",
  "version": "1.0.0",
  "title": "مكتبة dioptrin للغة APL",
- "description": "مكتبة dioptrin للغة APL. كلمات عربية للغة APL تلف حزمة dioptrin.",
+ "description": "تكامل الانعراج بسرعة بأسماء عربية: المعايرة التلقائية للصور وإيجاد القمم.",
  "entry": "dioptrin_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
